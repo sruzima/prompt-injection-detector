@@ -1,5 +1,5 @@
 # Prompt Injection Detector
-AAI6640 Applied Deep Learning · Group 3 · Solomon Ruzima, Cam Nguyen and John Hampson
+(https://prompt-injection-detector-mq2jk4lxyvuc3zqntj2xdv.streamlit.app/)
 
 Compare three classifiers on a single English prompt. The Streamlit app classifies text without executing it. The cards show raw injection scores, thresholds and per-prompt scoring time (excluding model loading). Bars rescale the scores to put each threshold at 50%; these are not calibrated probabilities.
 
