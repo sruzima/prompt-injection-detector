@@ -8,7 +8,10 @@ st.title("🛡️ Prompt Injection Detector")
 # Cache the model loading so it doesn't reload on every interaction
 @st.cache_resource
 def load_model():
-    tokenizer = AutoTokenizer.from_pretrained("slikd0t3x3/deberta-v3-prompt-injection")
+    tokenizer = AutoTokenizer.from_pretrained(
+    "slikd0t3x3/deberta-v3-prompt-injection",
+    use_fast=False
+)
     model = AutoModelForSequenceClassification.from_pretrained("slikd0t3x3/deberta-v3-prompt-injection")
     model.eval()
     return tokenizer, model
